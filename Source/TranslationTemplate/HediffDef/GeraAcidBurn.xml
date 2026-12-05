@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: acid burn -->
   <GeraAcidBurn.label>acid burn</GeraAcidBurn.label>
   <!-- EN: A severe rash of an acid burn. Can cause infection if left untreated. -->
@@ -13,5 +12,4 @@
   <GeraAcidBurn.labelNoun>an acid burn</GeraAcidBurn.labelNoun>
   <!-- EN: {0} in the {1} -->
   <GeraAcidBurn.labelNounPretty>{0} in the {1}</GeraAcidBurn.labelNounPretty>
-  
 </LanguageData>
