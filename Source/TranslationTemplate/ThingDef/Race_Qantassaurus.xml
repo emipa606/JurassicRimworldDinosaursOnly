@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: Qantassaurus -->
   <JRWQantassaurus.label>Qantassaurus</JRWQantassaurus.label>
   <!-- EN: - - > INGEN INTERNAL CASE FILE #02012-1999 [QANTASSAURUS INTREPIDUS] CODENAME: DAUNTLESS >993\n\nA small striped ornithischian. Obscure, but perhaps most well known for the mass stampede tracks created by this creature and Timimus hermani in the australian flats. -->
@@ -15,5 +14,4 @@ A small striped ornithischian. Obscure, but perhaps most well known for the mass
   <JRWQantassaurus.tools.teeth.label>teeth</JRWQantassaurus.tools.teeth.label>
   <!-- EN: head -->
   <JRWQantassaurus.tools.head.label>head</JRWQantassaurus.tools.head.label>
-  
 </LanguageData>

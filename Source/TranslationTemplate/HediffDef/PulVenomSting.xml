@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: venom sting -->
   <PulVenomSting.label>venom sting</PulVenomSting.label>
   <!-- EN: A puncture wound from injected venom. Can cause infection if left untreated, and may cause dementia or carcinomas if allowed to build up from repeated attacks. -->
@@ -13,7 +12,6 @@
   <PulVenomSting.labelNoun>a venom sting wound</PulVenomSting.labelNoun>
   <!-- EN: {0} in the {1} -->
   <PulVenomSting.labelNounPretty>{0} in the {1}</PulVenomSting.labelNounPretty>
-  
   <!-- EN: venom buildup -->
   <VenomBuildup.label>venom buildup</VenomBuildup.label>
   <!-- EN: Venom built up in the system from repeated attacks. Can cause mobility issues, loss of consciousness, and even dementia and/or carcinomas. -->
@@ -30,5 +28,4 @@
   <VenomBuildup.stages.serious.label>serious</VenomBuildup.stages.serious.label>
   <!-- EN: extreme -->
   <VenomBuildup.stages.extreme.label>extreme</VenomBuildup.stages.extreme.label>
-  
 </LanguageData>
