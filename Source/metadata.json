@@ -4,5 +4,11 @@
   "CanRemove": "2",
   "PreviewVersion": "1.6",
   "SocialImageSet": true,
-  "LastXmlCleaning": "2025-08-03T22:48:05.579343+02:00"
+  "LastXmlCleaning": "2025-08-03T22:48:05.579343+02:00",
+  "Patches": false,
+  "Defs": true,
+  "Assemblies": true,
+  "LinesOfCode": 0,
+  "LinesOfXML": 1141126,
+  "CodeBaseSize": 95
 }

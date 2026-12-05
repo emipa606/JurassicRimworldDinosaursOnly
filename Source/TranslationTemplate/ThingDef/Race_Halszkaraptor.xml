@@ -1,5 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
+  
   <!-- EN: Halszkaraptor -->
   <JRWHalszkaraptor.label>Halszkaraptor</JRWHalszkaraptor.label>
   <!-- EN: - - > INGEN INTERNAL CASE FILE #084732-2017 [HALSZKARAPTOR ESCUILLIEI] CODENAME: BLACK-SWAN >3\n\nA bizarre dromaeosaur that adapted to a semi-aquatic lifestyle, similar to geese and other such waterfowl. Though graceful, their attacks are swift and deadly. -->
@@ -14,4 +15,5 @@ A bizarre dromaeosaur that adapted to a semi-aquatic lifestyle, similar to geese
   <JRWHalszkaraptor.tools.teeth.label>teeth</JRWHalszkaraptor.tools.teeth.label>
   <!-- EN: head -->
   <JRWHalszkaraptor.tools.head.label>head</JRWHalszkaraptor.tools.head.label>
+  
 </LanguageData>
